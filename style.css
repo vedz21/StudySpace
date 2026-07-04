@@ -1,0 +1,378 @@
+:root {
+  --bg: #f6f1e9;
+  --card-bg: #ffffff;
+  --text-main: #4b456b;
+  --text-light: #6b6878;
+  --primary: #e0764f;
+  --primary-dark: #c65e39;
+  --accent: #4b4470;
+  --radius: 12px;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  transition: background-color 0.4s ease;
+
+
+}
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.navbar {
+  background-color: var(--accent);
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .logo {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  color: #e9e6f5;
+  margin-left: 24px;
+  font-size: 15px;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.center {
+  text-align: center;
+}
+
+.OSR {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 12px 0 16px;
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+p {
+  color: var(--text-light);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: var(--primary);
+  color: white;
+  padding: 13px 26px;
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent);
+  color: white;
+}
+
+/* ---------- Feature cards (home page) ---------- */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.feature-card .icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.feature-card h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* ---------- Room cards (rooms.html) ---------- */
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.room-card {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  background-color: var(--card-bg);
+  transition: transform 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+}
+
+.room-banner {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+}
+
+.room-banner.library {
+  background-color: #d8b98a;
+  background-image: url('lib1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.room-banner.cafe {
+  background-color: #e3a891;
+}
+
+.room-banner.forest {
+  background-color: #9fc9a3;
+}
+
+.room-banner.lounge {
+  background-color: #b6a4d6;
+}
+
+.room-info {
+  padding: 18px 20px 22px;
+  text-align: center;
+}
+
+.room-info h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.room-info p {
+  font-size: 13px;
+  margin: 0 0 16px;
+}
+
+/* ---------- Study room page ---------- */
+.room-header {
+  text-align: center;
+  padding: 30px 0 10px;
+}
+
+.room-header span.tag {
+  display: inline-block;
+  background-color: var(--card-bg);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-light);
+  box-shadow: var(--shadow);
+}
+
+.studio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+  .studio {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px;
+}
+
+/* timer */
+.mode-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.mode-btn {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-family: inherit;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.mode-btn.active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+#timeDisplay {
+  font-size: 52px;
+  font-weight: 700;
+  text-align: center;
+  margin: 10px 0 22px;
+  color: var(--accent);
+}
+
+.timer-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* to-do list */
+.todo-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-input-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.todo-input-row input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 4px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#taskList li.done span {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+#taskList li span {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#taskList li button {
+  background: none;
+  border: none;
+  color: #cc4444;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#taskCount {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* quote */
+.quote-card {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.quote-card p {
+  font-style: italic;
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+.quote-card button {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 8px;
+}
